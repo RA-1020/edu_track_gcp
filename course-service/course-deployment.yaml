@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: course-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: course-service
+  template:
+    metadata:
+      labels:
+        app: course-service
+    spec:
+      containers:
+        - name: course-service
+          image: us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/course-service:1.0
+          ports:
+            - containerPort: 5000
+          env:
+            - name: DB_USER
+              value: "edutrack-user"
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: edutrack-db-credentials
+                  key: password
+            - name: DB_NAME
+              valueFrom:
+                secretKeyRef:
+                  name: edutrack-db-credentials
+                  key: database
+            - name: DB_HOST
+              value: "35.226.224.89"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: course-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: course-service
+  ports:
+    - port: 5000
+      targetPort: 5000

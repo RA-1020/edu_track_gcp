@@ -1,0 +1,20 @@
+✔
+SERVICE: edu-frontend
+REGION: us-central1
+URL: https://edu-frontend-872794654448.us-central1.run.app
+LAST DEPLOYED BY: rahmad.bese22seecs@seecs.edu.pk
+LAST DEPLOYED AT: 2025-12-02T17:54:24.691431Z
+
+✔
+SERVICE: enrollment-service
+REGION: us-central1
+URL: https://enrollment-service-872794654448.us-central1.run.app
+LAST DEPLOYED BY: rahmad.bese22seecs@seecs.edu.pk
+LAST DEPLOYED AT: 2025-12-02T17:54:29.893798Z
+
+✔
+SERVICE: frontend
+REGION: us-central1
+URL: https://frontend-872794654448.us-central1.run.app
+LAST DEPLOYED BY: rahmad.bese22seecs@seecs.edu.pk
+LAST DEPLOYED AT: 2025-12-02T17:54:35.063803Z

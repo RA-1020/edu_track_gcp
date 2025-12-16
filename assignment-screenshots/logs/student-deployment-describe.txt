@@ -1,0 +1,35 @@
+Name:                   student-service
+Namespace:              default
+CreationTimestamp:      Mon, 24 Nov 2025 18:23:36 +0000
+Labels:                 <none>
+Annotations:            deployment.kubernetes.io/revision: 4
+Selector:               app=student-service
+Replicas:               2 desired | 2 updated | 2 total | 2 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  25% max unavailable, 25% max surge
+Pod Template:
+  Labels:       app=student-service
+  Annotations:  kubectl.kubernetes.io/restartedAt: 2025-11-24T18:59:36Z
+  Containers:
+   student-service:
+    Image:      us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/student-service:1.0
+    Port:       5000/TCP
+    Host Port:  0/TCP
+    Environment:
+      DB_USER:      <set to the key 'username' in secret 'edutrack-db-credentials'>  Optional: false
+      DB_PASSWORD:  <set to the key 'password' in secret 'edutrack-db-credentials'>  Optional: false
+      DB_NAME:      <set to the key 'database' in secret 'edutrack-db-credentials'>  Optional: false
+      DB_HOST:      35.226.224.89
+    Mounts:         <none>
+  Volumes:          <none>
+  Node-Selectors:   <none>
+  Tolerations:      <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Progressing    True    NewReplicaSetAvailable
+  Available      True    MinimumReplicasAvailable
+OldReplicaSets:  student-service-7b4646c7db (0/0 replicas created), student-service-7d969fd66c (0/0 replicas created), student-service-76f9bb4b58 (0/0 replicas created)
+NewReplicaSet:   student-service-64f76dc59b (2/2 replicas created)
+Events:          <none>

@@ -1,0 +1,129 @@
+{
+  "apiVersion": "serving.knative.dev/v1",
+  "kind": "Service",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "547.0.0",
+      "run.googleapis.com/ingress": "all",
+      "run.googleapis.com/ingress-status": "all",
+      "run.googleapis.com/maxScale": "3",
+      "run.googleapis.com/operation-id": "f5c08746-0982-447f-998e-bbfba352f4c2",
+      "run.googleapis.com/urls": "[\"https://enrollment-service-872794654448.us-central1.run.app\",\"https://enrollment-service-lvcrt26fdq-uc.a.run.app\"]",
+      "serving.knative.dev/creator": "rahmad.bese22seecs@seecs.edu.pk",
+      "serving.knative.dev/lastModifier": "rahmad.bese22seecs@seecs.edu.pk"
+    },
+    "creationTimestamp": "2025-11-25T12:09:44.305686Z",
+    "generation": 8,
+    "labels": {
+      "cloud.googleapis.com/location": "us-central1"
+    },
+    "name": "enrollment-service",
+    "namespace": "872794654448",
+    "resourceVersion": "AAZE+8mXgqY",
+    "selfLink": "/apis/serving.knative.dev/v1/namespaces/872794654448/services/enrollment-service",
+    "uid": "a04a95ec-e1f4-4d71-a6a0-eeaa51d2ed09"
+  },
+  "spec": {
+    "template": {
+      "metadata": {
+        "annotations": {
+          "run.googleapis.com/client-name": "gcloud",
+          "run.googleapis.com/client-version": "547.0.0",
+          "run.googleapis.com/startup-cpu-boost": "true"
+        },
+        "labels": {
+          "client.knative.dev/nonce": "jdilolijtl",
+          "run.googleapis.com/startupProbeType": "Default"
+        }
+      },
+      "spec": {
+        "containerConcurrency": 80,
+        "containers": [
+          {
+            "env": [
+              {
+                "name": "DB_HOST",
+                "value": "35.226.224.89"
+              },
+              {
+                "name": "DB_USER",
+                "value": "root"
+              },
+              {
+                "name": "DB_PASS",
+                "value": "CCAssignment2"
+              },
+              {
+                "name": "DB_NAME",
+                "value": "edutrackdb"
+              }
+            ],
+            "image": "gcr.io/ccassignment2edutrack/enrollment-service",
+            "ports": [
+              {
+                "containerPort": 8080,
+                "name": "http1"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1000m",
+                "memory": "512Mi"
+              }
+            },
+            "startupProbe": {
+              "failureThreshold": 1,
+              "periodSeconds": 240,
+              "tcpSocket": {
+                "port": 8080
+              },
+              "timeoutSeconds": 240
+            }
+          }
+        ],
+        "serviceAccountName": "872794654448-compute@developer.gserviceaccount.com",
+        "timeoutSeconds": 300
+      }
+    },
+    "traffic": [
+      {
+        "latestRevision": true,
+        "percent": 100
+      }
+    ]
+  },
+  "status": {
+    "address": {
+      "url": "https://enrollment-service-lvcrt26fdq-uc.a.run.app"
+    },
+    "conditions": [
+      {
+        "lastTransitionTime": "2025-12-02T17:54:29.893798Z",
+        "status": "True",
+        "type": "Ready"
+      },
+      {
+        "lastTransitionTime": "2025-11-25T13:14:04.411950Z",
+        "status": "True",
+        "type": "ConfigurationsReady"
+      },
+      {
+        "lastTransitionTime": "2025-11-25T13:14:08.226819Z",
+        "status": "True",
+        "type": "RoutesReady"
+      }
+    ],
+    "latestCreatedRevisionName": "enrollment-service-00006-8dj",
+    "latestReadyRevisionName": "enrollment-service-00006-8dj",
+    "observedGeneration": 8,
+    "traffic": [
+      {
+        "latestRevision": true,
+        "percent": 100,
+        "revisionName": "enrollment-service-00006-8dj"
+      }
+    ],
+    "url": "https://enrollment-service-lvcrt26fdq-uc.a.run.app"
+  }
+}

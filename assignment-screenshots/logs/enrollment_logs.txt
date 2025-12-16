@@ -1,0 +1,6 @@
+2025-12-02 17:57:08 GET 200 https://enrollment-service-872794654448.us-central1.run.app/enrollments
+2025-12-02 17:57:09 [2025-12-02 17:57:09 +0000] [2] [INFO] Starting gunicorn 20.1.0
+2025-12-02 17:57:09 [2025-12-02 17:57:09 +0000] [2] [INFO] Listening at: http://0.0.0.0:8080 (2)
+2025-12-02 17:57:09 [2025-12-02 17:57:09 +0000] [2] [INFO] Using worker: sync
+2025-12-02 17:57:09 [2025-12-02 17:57:09 +0000] [3] [INFO] Booting worker with pid: 3
+2025-12-02 17:57:18 GET 200 https://enrollment-service-872794654448.us-central1.run.app/enrollments

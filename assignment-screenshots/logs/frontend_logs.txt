@@ -1,0 +1,22 @@
+2025-12-02 17:57:03 GET 304 https://frontend-872794654448.us-central1.run.app/
+2025-12-02 17:57:05 > my-v0-project@0.1.0 start
+2025-12-02 17:57:05 > next start -p 8080
+2025-12-02 17:57:06    ▲ Next.js 16.0.3
+2025-12-02 17:57:06    - Local:         http://localhost:8080
+2025-12-02 17:57:06    - Network:       http://169.254.8.1:8080
+2025-12-02 17:57:06  ✓ Starting...
+2025-12-02 17:57:07  ✓ Ready in 919ms
+2025-12-02 17:57:08 GET 404 https://frontend-872794654448.us-central1.run.app/_vercel/insights/script.js
+2025-12-02 17:57:08 GET 200 https://frontend-872794654448.us-central1.run.app/api/enrollments
+2025-12-02 17:57:08 GET 304 https://frontend-872794654448.us-central1.run.app/icon.svg
+2025-12-02 17:57:08 GET 304 https://frontend-872794654448.us-central1.run.app/icon-light-32x32.png
+2025-12-02 17:57:08 GET 304 https://frontend-872794654448.us-central1.run.app/icon-dark-32x32.png
+2025-12-02 17:57:08 GET 200 https://frontend-872794654448.us-central1.run.app/api/courses
+2025-12-02 17:57:13 GET 200 https://frontend-872794654448.us-central1.run.app/api/students
+2025-12-02 17:57:18 GET 200 https://frontend-872794654448.us-central1.run.app/api/enrollments
+2025-12-02 17:57:18 GET 200 https://frontend-872794654448.us-central1.run.app/api/courses
+2025-12-02 18:12:21 npm notice
+2025-12-02 18:12:21 npm notice New major version of npm available! 10.8.2 -> 11.6.4
+2025-12-02 18:12:21 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.4
+2025-12-02 18:12:21 npm notice To update run: npm install -g npm@11.6.4
+2025-12-02 18:12:21 npm notice

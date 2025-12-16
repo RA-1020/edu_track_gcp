@@ -1,0 +1,2 @@
+NAME                                              STATUS   ROLES    AGE   VERSION               INTERNAL-IP   EXTERNAL-IP    OS-IMAGE                             KERNEL-VERSION   CONTAINER-RUNTIME
+gke-edutrack-cluster-default-pool-4c75012c-1csh   Ready    <none>   26m   v1.33.5-gke.1201000   10.128.0.6    35.225.38.51   Container-Optimized OS from Google   6.6.105+         containerd://2.0.6

@@ -1,0 +1,21 @@
+NAMESPACE         NAME                                                         READY   STATUS    RESTARTS      AGE   IP           NODE                                              NOMINATED NODE   READINESS GATES
+default           course-service-586967ff4f-9blp4                              1/1     Running   0             31h   10.24.0.3    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+default           course-service-586967ff4f-vnqc5                              1/1     Running   0             31h   10.24.0.13   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+default           enrollment-service-54476ff85-h9h2f                           1/1     Running   0             31h   10.24.0.12   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+default           enrollment-service-54476ff85-xqpzq                           1/1     Running   0             31h   10.24.0.11   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+default           student-service-64f76dc59b-8qzvm                             1/1     Running   0             31h   10.24.0.8    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+default           student-service-64f76dc59b-zgh65                             1/1     Running   0             31h   10.24.0.15   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+gke-managed-cim   kube-state-metrics-0                                         2/2     Running   0             31h   10.24.0.4    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+gmp-system        collector-f82h9                                              2/2     Running   0             26m   10.24.0.6    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+gmp-system        gmp-operator-bc684d666-66kx9                                 1/1     Running   0             31h   10.24.0.2    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       event-exporter-gke-67df4c75fd-v6z2l                          2/2     Running   0             31h   10.24.0.16   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       fluentbit-gke-tjw4t                                          3/3     Running   0             26m   10.128.0.6   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       gke-metrics-agent-pv7jd                                      3/3     Running   0             26m   10.128.0.6   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       konnectivity-agent-778d69ddd9-txhw5                          2/2     Running   0             31h   10.24.0.5    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       konnectivity-agent-autoscaler-6d9956645f-8hzwl               1/1     Running   0             31h   10.24.0.7    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       kube-dns-66bd98687d-bw7qk                                    4/4     Running   0             31h   10.24.0.9    gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       kube-dns-autoscaler-5bf7f79bb4-gwrw4                         1/1     Running   0             31h   10.24.0.10   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       kube-proxy-gke-edutrack-cluster-default-pool-4c75012c-1csh   1/1     Running   0             26m   10.128.0.6   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       l7-default-backend-78858cccc9-92pz5                          1/1     Running   0             31h   10.24.0.14   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       metrics-server-v1.33.0-6b8795c6f6-nv4rb                      1/1     Running   0             31h   10.24.0.17   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>
+kube-system       pdcsi-node-t6hrm                                             2/2     Running   1 (25m ago)   26m   10.128.0.6   gke-edutrack-cluster-default-pool-4c75012c-1csh   <none>           <none>

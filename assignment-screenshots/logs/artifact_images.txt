@@ -1,0 +1,20 @@
+IMAGE: us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/course-service
+DIGEST: sha256:83007e0b85778039dce69875b3d57e9bfd7f91495fcefab5c4447d317e800c57
+TAGS: 1.0
+CREATE_TIME: 2025-11-24T19:14:01
+UPDATE_TIME: 2025-11-24T19:14:01
+SIZE: 78983974
+
+IMAGE: us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/enrollment-service
+DIGEST: sha256:76761029846a81ebf6133e41161bdc1914d7690d93b1f2027ee95ba71406d3a9
+TAGS: 1.0
+CREATE_TIME: 2025-11-24T19:19:43
+UPDATE_TIME: 2025-11-24T19:19:43
+SIZE: 78983993
+
+IMAGE: us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/student-service
+DIGEST: sha256:75762b54b1e2ca24a5e77ef6e720384a35d80f6fe029e6fa67b0e61e5fd39544
+TAGS: 1.0
+CREATE_TIME: 2025-11-24T18:18:39
+UPDATE_TIME: 2025-11-24T18:18:39
+SIZE: 78984013

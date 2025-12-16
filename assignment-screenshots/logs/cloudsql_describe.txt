@@ -1,0 +1,157 @@
+backendType: SECOND_GEN
+connectionName: ccassignment2edutrack:us-central1:edutrack-sql-instance
+createTime: '2025-11-24T17:45:14.542Z'
+databaseInstalledVersion: MYSQL_8_0_41
+databaseVersion: MYSQL_8_0
+etag: 1f3b2680993de29393992d2389fe04d78c9a488b2a8e822bc92e27ac3e635d51
+gceZone: us-central1-c
+geminiConfig:
+  activeQueryEnabled: false
+  entitled: false
+  flagRecommenderEnabled: true
+  indexAdvisorEnabled: false
+includeReplicasForMajorVersionUpgrade: false
+instanceType: CLOUD_SQL_INSTANCE
+ipAddresses:
+- ipAddress: 35.226.224.89
+  type: PRIMARY
+kind: sql#instance
+maintenanceVersion: MYSQL_8_0_41.R20251004.01_14
+name: edutrack-sql-instance
+project: ccassignment2edutrack
+region: us-central1
+satisfiesPzi: true
+selfLink: https://sqladmin.googleapis.com/sql/v1beta4/projects/ccassignment2edutrack/instances/edutrack-sql-instance
+serverCaCert:
+  cert: |-
+    -----BEGIN CERTIFICATE-----
+    MIIDfzCCAmegAwIBAgIBADANBgkqhkiG9w0BAQsFADB3MS0wKwYDVQQuEyQ5OTFm
+    MmZhZC1mODk3LTQ0ZGItYjYxYS03YzU2ZWQyZmFiODUxIzAhBgNVBAMTGkdvb2ds
+    ZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUsIEluYzELMAkG
+    A1UEBhMCVVMwHhcNMjUxMTI0MTc0NTQ2WhcNMzUxMTIyMTc0NjQ2WjB3MS0wKwYD
+    VQQuEyQ5OTFmMmZhZC1mODk3LTQ0ZGItYjYxYS03YzU2ZWQyZmFiODUxIzAhBgNV
+    BAMTGkdvb2dsZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUs
+    IEluYzELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB
+    AQCzjmya9qYLoJ92fujkO72sdLuIZf3zBGzz1aDHxByEik4RluNw3y7deE+e9gvv
+    Bj1flmcvQMeMUAbkCFnVgH2Jn9ONtNikb2kX7cuvWBcnTNtLn26Y6zwbxXy1EMoo
+    B7ErPlx3vmtKIRP40/NnQLaBiaymxMdKoKrJ52TTXyCQujhFh9ls/XvZ4W++XggA
+    55tZCl9AiqcgBlcDDny/wkH6dM0LfVBfzue3bKD9yw7mruDAh1LBj8K2hXVfBCMP
+    nXaZv21OsJst4oXYFOzHNla8E3N0LNP4TqxFb0StBnpau8ZNrjOvAAJwWozEwVlv
+    oLlp0eRoqm/TPdcj9ho5X2TzAgMBAAGjFjAUMBIGA1UdEwEB/wQIMAYBAf8CAQAw
+    DQYJKoZIhvcNAQELBQADggEBABgPEmTFnwZ5sTO+VgbOlDDo595ZMw29/eZKMDVU
+    AuKnvzpOp0GLk/ptXjO8D1TOq5mlYCP80CP0mlosq29Ey2wNo5bVXNrM5B+JJtZw
+    iBaPuKL514MzKXiZssF8tbwsh5xRp2bV2fJMn5iQRH17oTGweVZDBNClxqYqLKPb
+    YRdWaa/usKeaAi7OUn+KRBUl9Jq5rHE2H4Bjnq0kN2priBIU87Ij0xALAIWnllkf
+    SbDKdAZxH7QzmjcFToWcvge6EyDR56v0H3fKK+sHDm3BeLpa5ldMxkoVaEqX89Go
+    WILIsCzi2YHVK89zLjYLzrhurjzrgZLaJroc1FidZY7kD6g=
+    -----END CERTIFICATE-----
+  certSerialNumber: '0'
+  commonName: C=US,O=Google\, Inc,CN=Google Cloud SQL Server CA,dnQualifier=991f2fad-f897-44db-b61a-7c56ed2fab85
+  createTime: '2025-11-24T17:45:46.452Z'
+  expirationTime: '2035-11-22T17:46:46.452Z'
+  instance: edutrack-sql-instance
+  kind: sql#sslCert
+  sha1Fingerprint: 67e219825492687876067d661bdafe91048d5ae2
+serviceAccountEmailAddress: p872794654448-wucsd8@gcp-sa-cloud-sql.iam.gserviceaccount.com
+settings:
+  activationPolicy: ALWAYS
+  availabilityType: ZONAL
+  backupConfiguration:
+    backupRetentionSettings:
+      retainedBackups: 7
+      retentionUnit: COUNT
+    backupTier: STANDARD
+    enabled: false
+    kind: sql#backupConfiguration
+    startTime: 11:00
+    transactionLogRetentionDays: 7
+    transactionalLogStorageState: TRANSACTIONAL_LOG_STORAGE_STATE_UNSPECIFIED
+  connectorEnforcement: NOT_REQUIRED
+  dataDiskSizeGb: '10'
+  dataDiskType: PD_SSD
+  deletionProtectionEnabled: false
+  ipConfiguration:
+    authorizedNetworks:
+    - kind: sql#aclEntry
+      name: ''
+      value: 0.0.0.0
+    - kind: sql#aclEntry
+      name: ''
+      value: 0.0.0.0/0
+    enablePrivatePathForGoogleCloudServices: false
+    ipv4Enabled: true
+    requireSsl: false
+    serverCaMode: GOOGLE_MANAGED_INTERNAL_CA
+    serverCertificateRotationMode: SERVER_CERTIFICATE_ROTATION_MODE_UNSPECIFIED
+    sslMode: ALLOW_UNENCRYPTED_AND_ENCRYPTED
+  kind: sql#settings
+  locationPreference:
+    kind: sql#locationPreference
+    zone: us-central1-c
+  pricingPlan: PER_USE
+  replicationLagMaxSeconds: 31536000
+  replicationType: SYNCHRONOUS
+  settingsVersion: '70'
+  storageAutoResize: true
+  storageAutoResizeLimit: '0'
+  tier: db-custom-1-4096
+sqlNetworkArchitecture: NEW_NETWORK_ARCHITECTURE
+state: RUNNABLE
+upgradableDatabaseVersions:
+- displayName: MySQL 8.0.18
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_18
+- displayName: MySQL 8.0.26
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_26
+- displayName: MySQL 8.0.27
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_27
+- displayName: MySQL 8.0.28
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_28
+- displayName: MySQL 8.0.29
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_29
+- displayName: MySQL 8.0.30
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_30
+- displayName: MySQL 8.0.31
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_31
+- displayName: MySQL 8.0.32
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_32
+- displayName: MySQL 8.0.33
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_33
+- displayName: MySQL 8.0.34
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_34
+- displayName: MySQL 8.0.35
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_35
+- displayName: MySQL 8.0.36
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_36
+- displayName: MySQL 8.0.37
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_37
+- displayName: MySQL 8.0.39
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_39
+- displayName: MySQL 8.0.40
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_40
+- displayName: MySQL 8.0.42
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_42
+- displayName: MySQL 8.0.43
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_43
+- displayName: MySQL 8.0.44
+  majorVersion: MYSQL_8_0
+  name: MYSQL_8_0_44
+- displayName: MySQL 8.4
+  majorVersion: MYSQL_8_4
+  name: MYSQL_8_4

@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enrollment-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: enrollment-service
+  template:
+    metadata:
+      labels:
+        app: enrollment-service
+    spec:
+      containers:
+      - name: enrollment-service
+        image: us-central1-docker.pkg.dev/ccassignment2edutrack/edutrack-repo/enrollment-service:1.0
+        ports:
+        - containerPort: 5000
+        env:
+        - name: DB_HOST
+          value: "35.226.224.89"     
+        - name: DB_USER
+          value: "root"
+        - name: DB_PASS
+          value: "CCAssignment2"
+        - name: DB_NAME
+          value: "edutrackdb"
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: enrollment-service
+spec:
+  selector:
+    app: enrollment-service
+  ports:
+    - protocol: TCP
+      port: 5000
+      targetPort: 5000
+  type: ClusterIP
